@@ -1,0 +1,83 @@
+{
+    "policies": {
+      "AppAutoUpdate": true,
+      "BackgroundAppUpdate": true,  
+      "Cookies": {
+        "ExpireAtSessionEnd": true,
+        "Locked": true,
+        "Behavior": "reject-tracker",
+        "BehaviorPrivateBrowsing":  "reject-tracker",
+        "DisableFirefoxAccounts": true
+      },
+      "EnableTrackingProtection": {
+          "Value": true,
+          "Locked": true,
+          "Cryptomining": true ,
+          "Fingerprinting": true,
+          "Exceptions": []
+      },
+      "EncryptedMediaExtensions": {
+        "Enabled": false,
+        "Locked": true 
+      },
+      "ExtensionSettings": {
+          "*": {
+            "blocked_install_message": "This extension has not been approved, please contact the security team to review this extension.",
+            "installation_mode": "blocked",
+            "allowed_types": ["extension"]
+          },
+          "{d634138d-c276-4fc8-924b-40a0ea21d284}": {
+            "installation_mode": "allowed"
+          },
+          "plugin@okta.com": {
+            "installation_mode": "allowed"
+          },
+          "{bf855ead-d7c3-4c7b-9f88-9a7e75c0efdf}": {
+            "installation_mode": "allowed"
+          }
+        },
+      "OfferToSaveLogins": false,
+      "PasswordManagerEnabled": false,
+      "SanitizeOnShutdown": {
+        "Cache": true,
+        "Cookies": true,
+        "Downloads": false,
+        "FormData": true,
+        "History": false,
+        "Sessions": true,
+        "SiteSettings": true,
+        "OfflineApps": true,
+        "Locked": true 
+      },
+      "ManagedBookmarks": [
+        {
+          "toplevel_name": "Bugcrowd Help"
+        },
+        {
+          "url": "https://bugcrowd.okta.com",
+          "name": "okta"
+        },
+        {
+          "url": "https://bugcrowd.atlassian.net/servicedesk/customer/portals",
+          "name": "Jira service desks"
+        },
+        {
+          "name": "Service Desk quick access",
+          "children": [
+            {
+              "url": "https://bugcrowd.atlassian.net/servicedesk/customer/portal/51",
+              "name": "IT"
+            },
+            {
+              "url": "https://bugcrowd.atlassian.net/servicedesk/customer/portal/46",
+              "name": "Cybersecurity"
+            }
+          ]
+        }
+      ],
+      "WebsiteFilter": {
+        "Block": ["http://xss.ht/"],
+        "Exceptions": []
+      }
+    }
+  }
